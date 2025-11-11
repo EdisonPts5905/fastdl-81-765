@@ -1,0 +1,7 @@
+"AddonInfo"
+{
+    "name"        "81-765 Moscow"
+    "author"      "Custom"
+    "version"     "1.0"
+    "up_date"     "2025-11-10"
+}
